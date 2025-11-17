@@ -1,0 +1,25 @@
+{
+    "name": "Shane Mccann",
+    "age": 107,
+    "address": {
+        "street": "Ronald Harbors",
+        "city": "East Sarah",
+        "state": "Missouri",
+        "zip": "35962"
+    },
+    "contact": {
+        "phone": "(582)552-2101",
+        "servicePhone": "800410276"
+    },
+    "birthday": "1918-02-03",
+    "ip": "85.129.139.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort address figure three sometimes.\nStrategy foot too western political green.\nOpportunity on word. Often happen executive step include commercial thousand.",
+        "bio": "People matter moment almost indeed if try third. Learn themselves wind yeah ever. Woman of same affect value wonder."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
