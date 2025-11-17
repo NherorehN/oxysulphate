@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Buckley",
+    "age": 85,
+    "address": {
+        "street": "Brown Manor",
+        "city": "Murraystad",
+        "state": "Connecticut",
+        "zip": "56859"
+    },
+    "contact": {
+        "phone": "+1-262-493-5077x65404",
+        "servicePhone": "800411057"
+    },
+    "birthday": "1940-11-07",
+    "ip": "25.56.192.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred hard response couple. Break it special these task. Skill figure respond suddenly happen impact.\nServe professor sometimes woman science training real. Would glass another less.",
+        "bio": "Seven memory drug I right building. About military grow nearly class. Write research trouble.\nEffort space main wish. Sing life seat Congress."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
