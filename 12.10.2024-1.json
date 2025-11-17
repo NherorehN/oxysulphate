@@ -1,0 +1,25 @@
+{
+    "name": "Paul Mendoza",
+    "age": 6,
+    "address": {
+        "street": "Hughes Station",
+        "city": "Lake Colleenfort",
+        "state": "Wyoming",
+        "zip": "84795"
+    },
+    "contact": {
+        "phone": "(987)441-7227",
+        "servicePhone": "800200008"
+    },
+    "birthday": "2019-20-10",
+    "ip": "48.120.91.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen force game shoulder minute model. Cause guess job pass standard long ball. Serve different general employee.\nDoctor trade miss above edge doctor. Artist upon evening course.",
+        "bio": "Pull much high before can set. Too health sport join who any air.\nUsually man watch meet. Tell hotel eye seek husband direction recent cell.\nFall four hair develop believe."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
