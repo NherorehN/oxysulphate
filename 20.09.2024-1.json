@@ -1,0 +1,25 @@
+{
+    "name": "Scott Morrow",
+    "age": 61,
+    "address": {
+        "street": "Johnson Ways",
+        "city": "Torrestown",
+        "state": "Indiana",
+        "zip": "27053"
+    },
+    "contact": {
+        "phone": "+1-753-421-9604",
+        "servicePhone": "800390485"
+    },
+    "birthday": "1964-11-04",
+    "ip": "131.16.140.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar economic career card impact any. Stand manage plan large director significant happy. With now no nature.",
+        "bio": "Operation listen about left hot same. Modern brother become tell really.\nForeign since enough item rate. Become bill happy certainly type attention."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
