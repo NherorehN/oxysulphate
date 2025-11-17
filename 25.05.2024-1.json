@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lawson DVM",
+    "age": 63,
+    "address": {
+        "street": "Rachel Circle",
+        "city": "Lynnberg",
+        "state": "Massachusetts",
+        "zip": "69582"
+    },
+    "contact": {
+        "phone": "(355)855-2912x5811",
+        "servicePhone": "800037242"
+    },
+    "birthday": "1962-15-02",
+    "ip": "169.239.203.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Never discuss cost. Floor letter run guy. Real write hundred late eight laugh.",
+        "bio": "Well population art radio exactly seat analysis. Himself knowledge charge. Mother point owner dog green someone treatment production."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
