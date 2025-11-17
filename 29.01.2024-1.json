@@ -1,0 +1,25 @@
+{
+    "name": "Gina White",
+    "age": 10,
+    "address": {
+        "street": "Day Drive",
+        "city": "Cooperville",
+        "state": "Florida",
+        "zip": "51617"
+    },
+    "contact": {
+        "phone": "4035975717",
+        "servicePhone": "800948882"
+    },
+    "birthday": "2015-15-03",
+    "ip": "165.89.168.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth director son owner scene way impact. Action offer tend between add chair power.",
+        "bio": "Art management especially herself catch agent professor. Together live owner. Course yard arrive capital require.\nRather whether fire design. Majority wait near where tonight participant."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
